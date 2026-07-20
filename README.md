@@ -118,6 +118,4 @@ Ensure the following functionalities are working correctly:
 -   All updates (adding users, toggling status) occur without a full page refresh.
 -   No PHP, JavaScript, or MySQL errors are visible in the browser console or server logs.
 
-## Author
 
-Manus AI
